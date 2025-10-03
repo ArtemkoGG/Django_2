@@ -1,0 +1,28 @@
+{% extends "blog/base.html" %}
+{% load static %}
+
+{% block title %}Контакти | TechBlog{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blog/css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="contact-section">
+    <h1>Зв'яжіться з нами</h1>
+    <p class="contact-intro">
+        Ми завжди раді вашим повідомленням! Заповніть форму нижче, і ми відповімо якнайшвидше.
+    </p>
+
+    <div class="contact-form-container">
+        <form class="contact-form" method="post" action="{% url 'blog:contact' %}">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+            <input type="email" name="email" placeholder="Ваш email" required>
+            <input type="text" name="subject" placeholder="Тема" required>
+            <textarea name="message" placeholder="Ваше повідомлення" rows="6" required></textarea>
+            <button type="submit" class="btn">Відправити</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

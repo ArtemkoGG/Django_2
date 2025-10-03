@@ -1,0 +1,41 @@
+{% extends "blog/base.html" %}
+{% load static %}
+
+{% block title %}Наша команда | TechBlog{% endblock %}
+
+
+{% block content %}
+<section class="team">
+    <h1 class="team-title">Наша команда</h1>
+    <p class="team-intro">
+        За <strong>TechBlog</strong> стоїть команда ентузіастів технологій, розробників та авторів,
+        які щодня діляться досвідом і знаннями.
+    </p>
+
+    <div class="team-grid">
+        <div class="team-member">
+            <h2>Олександр</h2>
+            <p class="role">Головний редактор</p>
+            <p>Відповідає за якість контенту та стратегічний розвиток блогу.</p>
+        </div>
+
+        <div class="team-member">
+            <h2>Ірина</h2>
+            <p class="role">Технічний автор</p>
+            <p>Пише гайди для розробників і допомагає робити складне простим.</p>
+        </div>
+
+        <div class="team-member">
+            <h2>Андрій</h2>
+            <p class="role">Оглядач технологій</p>
+            <p>Стежить за останніми новинками у світі IT та гаджетів.</p>
+        </div>
+
+        <div class="team-member">
+            <h2>Олена</h2>
+            <p class="role">Редактор розділу «Досвід»</p>
+            <p>Збирає історії розробників та ділиться практичними кейсами.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

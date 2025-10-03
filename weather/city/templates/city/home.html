@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Погода в {{ city }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .hot { color: red; font-weight: bold; }
+        .cold { color: blue; font-weight: bold; }
+        .mild { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Погода в {{ city }}</h1>
+
+    <p>
+        Температура:
+        {% if temperature > 25 %}
+            <span class="hot">{{ temperature }}°C (дуже спекотно!)</span>
+        {% elif temperature < 10 %}
+            <span class="cold">{{ temperature }}°C (прохолодно, візьми куртку)</span>
+        {% else %}
+            <span class="mild">{{ temperature }}°C (приємна погода)</span>
+        {% endif %}
+    </p>
+
+    <p>Вологість: {{ humidity }}%</p>
+
+    <p>Умови:</p>
+    <ul>
+        {% for condition in conditions %}
+            <li>{{ condition }}</li>
+        {% empty %}
+            <li>Дані відсутні</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Прогноз</h2>
+    <ul>
+        {% for day in forecast %}
+            <li>
+                {{ day.day }}:
+                {% if day.temp > 25 %}
+                    <span class="hot">{{ day.temp }}°C</span>
+                {% elif day.temp < 10 %}
+                    <span class="cold">{{ day.temp }}°C</span>
+                {% else %}
+                    <span class="mild">{{ day.temp }}°C</span>
+                {% endif %}
+            </li>
+        {% empty %}
+            <li>Прогноз відсутній</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
