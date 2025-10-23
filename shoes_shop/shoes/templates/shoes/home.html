@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Взуття - Головна</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #34495e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: inline-block;
+            transition: background 0.3s, color 0.3s;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #1abc9c;
+            color: #fff;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600180758895-0c23655f0c0d?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 40px;
+            font-size: 2em;
+            color: #2c3e50;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .product {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            width: 220px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .product img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            background-color: #f9f9f9;
+        }
+
+        .product p {
+            margin: 15px 0;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .product a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Світ Стильного Взуття</h1>
+</header>
+
+<nav>
+    <a href="home.html">Головна</a>
+    <a href="#brands">Бренди</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<div class="hero">
+    Знайдіть своє ідеальне взуття
+</div>
+
+<section id="brands" class="section">
+    <h2>Популярні бренди</h2>
+    <div class="products">
+        <div class="product">
+            <a href="nike/">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_nike_principal.jpg" alt="Nike">
+                <p>Nike</p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="adidas.html">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas">
+                <p>Adidas</p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="puma.html">
+                <img src="https://vacatures.bataviastad.nl/app/uploads/fly-images/233/Puma-zw_600x450-400x300-c.png" alt="Puma">
+                <p>Puma</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Контакти</h2>
+    <p>Email: info@shoes.com</p>
+    <p>Телефон: +380 992 362 603</p>
+    <p>Адреса: вул. Нова, 4, Бориспіль, Україна</p>
+</section>
+
+<footer>
+    &copy; 2025 Всі права захищені | Взуття
+</footer>
+
+</body>
+</html>

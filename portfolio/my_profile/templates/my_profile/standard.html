@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Базовий пакет | Моє Портфоліо</title>
+  <link rel="stylesheet" href="{% static 'my_profile/css/style_2.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚙️ Стандарт</h1>
+<p>Збалансований варіант для малого бізнесу або персональних сайтів з кількома сторінками та інтерактивом.</p>
+<ul>
+  <li>До 5 сторінок</li>
+  <li>Форма зворотного зв’язку</li>
+  <li>Оптимізація швидкості</li>
+  <li>Термін виконання — 7 днів</li>
+</ul>
+<div class="price">₴3000</div>
+
+<form method="post" action="/services/">
+    {% csrf_token %}
+  <input type="text" name="name" placeholder="Ваше ім’я" required>
+  <input type="email" name="email" placeholder="Ваш email" required>
+  <input type="text" name="project_name" placeholder="Назва сайту / бренду">
+    <input type="text" name="budget" placeholder="Орієнтовний бюджет (необов’язково)">
+  <textarea name="description" placeholder="Опишіть бажані функції або розділи сайту"></textarea>
+  <button type="submit" class="btn">Надіслати заявку</button>
+</form>
+
+    <br>
+    <a href="{% url 'my_profile:services' %}" class="btn">⬅ Назад до пакетів</a>
+  </div>
+</body>
+</html>

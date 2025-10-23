@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пакети Послуг | Моє Портфоліо</title>
+  <link rel="stylesheet" href="{% static 'my_profile/css/style_5.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>Пакети послуг</h1>
+
+    <div class="pricing">
+      <div class="card">
+        <h2>💡 Базовий</h2>
+        <p class="price">₴1500</p>
+        <ul class="features">
+          <li>Односторінковий сайт</li>
+          <li>Адаптивний дизайн</li>
+          <li>Базова SEO-оптимізація</li>
+          <li>Термін виконання — 3 дні</li>
+        </ul>
+        <a href="base/" class="btn">Замовити</a>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ Стандарт</h2>
+        <p class="price">₴3000</p>
+        <ul class="features">
+          <li>До 5 сторінок</li>
+          <li>Форма зворотного зв’язку</li>
+          <li>Оптимізація швидкості</li>
+          <li>Термін виконання — 7 днів</li>
+        </ul>
+        <a href="standard/" class="btn">Замовити</a>
+      </div>
+
+      <div class="card">
+        <h2>🚀 Преміум</h2>
+        <p class="price">₴6000</p>
+        <ul class="features">
+          <li>Повноцінний сайт / магазин</li>
+          <li>Індивідуальний дизайн</li>
+          <li>Інтеграція з API / CRM</li>
+          <li>Технічна підтримка 1 місяць</li>
+        </ul>
+        <a href="premium/" class="btn">Замовити</a>
+      </div>
+    </div>
+
+    <a href="/" class="btn back">⬅ Назад додому</a>
+  </div>
+</body>
+</html>

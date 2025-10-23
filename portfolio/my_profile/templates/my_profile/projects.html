@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Проєкти | Моє Портфоліо</title>
+  <link rel="stylesheet" href="{% static 'my_profile/css/style_4.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>Мої проєкти</h1>
+
+    <div class="projects">
+      <div class="card">
+        <h2>🛒 Online Shop (Flask)</h2>
+        <p>
+          Повноцінний інтернет-магазин, створений на Flask з використанням SQLite, авторизації користувачів, кошика та адмінпанелі.
+        </p>
+        <a href="https://github.com/ArtemkoGG/PythonProject999" class="btn">Переглянути</a>
+      </div>
+
+      <div class="card">
+        <h2>⚙️ ServiceDesk (FastAPI)</h2>
+        <p>
+          Система керування заявками підтримки, розроблена на FastAPI.
+          Включає API для заявок, користувачів та статусів, а також JWT-автентифікацію.
+        </p>
+        <a href="https://github.com/ArtemkoGG/PythonProject33" class="btn">Переглянути</a>
+      </div>
+
+      <div class="card">
+        <h2>🤖 MathTgBot (Telegram)</h2>
+        <p>
+          Телеграм-бот, що допомагає з математикою: розв’язує приклади, генерує задачі й пояснює кроки розрахунків.
+          Реалізований на Python з aiogram.
+        </p>
+        <a href="https://github.com/ArtemkoGG/MathTgBot3" class="btn">Переглянути</a>
+      </div>
+    </div>
+
+    <a href="/" class="btn back">⬅ Назад додому</a>
+  </div>
+</body>
+</html>

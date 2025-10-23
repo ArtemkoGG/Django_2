@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Базовий пакет | Моє Портфоліо</title>
+  <link rel="stylesheet" href="{% static 'my_profile/css/style_2.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Преміум</h1>
+<p>Найкраще рішення для компаній, що хочуть виділитися. Повнофункціональний сайт із унікальним дизайном, інтеграціями та підтримкою.</p>
+<ul>
+  <li>Індивідуальний дизайн</li>
+  <li>Інтернет-магазин або корпоративний сайт</li>
+  <li>Інтеграція з API / CRM</li>
+  <li>1 місяць техпідтримки</li>
+</ul>
+<div class="price">₴6000</div>
+
+<form method="post" action="/services/">
+    {% csrf_token %}
+  <input type="text" name="name" placeholder="Ваше ім’я" required>
+  <input type="email" name="email" placeholder="Ваш email" required>
+  <input type="text" name="project_name" placeholder="Назва проєкту / компанії">
+  <input type="text" name="budget" placeholder="Орієнтовний бюджет (необов’язково)">
+  <textarea name="description" placeholder="Опишіть ваш проєкт або функціонал, який потрібен"></textarea>
+  <button type="submit" class="btn">Надіслати заявку</button>
+</form>
+
+    <br>
+    <a href="{% url 'my_profile:services' %}" class="btn">⬅ Назад до пакетів</a>
+  </div>
+</body>
+</html>

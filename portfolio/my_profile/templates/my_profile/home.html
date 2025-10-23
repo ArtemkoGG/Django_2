@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Моє Портфоліо</title>
+  <link rel="stylesheet" href="{% static 'my_profile/css/style_1.css' %}">
+</head>
+<body>
+  <div class="container">
+    <img src="https://www.shutterstock.com/image-vector/avatar-photo-default-user-icon-600nw-2345549599.jpg" alt="Моє фото" class="avatar">
+    <h1>Привіт, я <span style="color:#6cd4ff;">Артем</span></h1>
+    <p>Фронтенд-розробник / Дизайнер / Творча душа.
+    Створюю красиві, інтуїтивні веб-рішення 💡</p>
+    <div class="buttons">
+      <a href="/about/" class="btn">Про мене</a>
+      <a href="/projects/" class="btn">Проєкти</a>
+      <a href="/services/" class="btn">Пакети Послуг</a>
+      <a href="/articles/" class="btn">Мої статті</a>
+    </div>
+  </div>
+</body>
+</html>
